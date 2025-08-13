@@ -1,2 +1,2 @@
-git is a verssion control system.
+git is a  distributed verssion control system.
 git is free software.
